@@ -38,7 +38,7 @@ enum class Color {
 
 ## Method
 
-- **[MUST]** Put lambda expression out of `()` when last argument type of method is function.
+- **[MUST]** Put lambda expression out of `()` when last argument type of method is a function.
 
 ```kotlin
 // Bad
@@ -48,7 +48,7 @@ val ints = Array(5, { it * 2 })
 val ints = Array(5) { it * 2 }
 ```
 
-- **[MUST]** Omit `()` when method has only one argument that is function.
+- **[MUST]** Omit `()` when method has only one argument that is a function.
 
 ```kotlin
 // Bad
@@ -74,8 +74,8 @@ fun method() {
 
 ## Null-Safety
 
-- **[MUST]** Use `!!` only when you would like to explicit Non-Null variables
-- **[SHOULD]** Use `?:` operator as possible to check null value in assignment expression.
+- **[MUST]** Use `!!` only when you would like to make Non-Null variables explicit
+- **[SHOULD]** Use the `?:` operator where possible to check null value in assignment expression.
 
 ```kotlin
 // Bad

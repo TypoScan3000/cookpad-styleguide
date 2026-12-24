@@ -147,7 +147,7 @@ client.search(keyword: "Sushi") { results, error in
 ### Property
 
 - **[MUST]** Use the most restrictive access modifier if possible.
-- **[MUST]** Use `private(set)` for the property want to write from limited scopes.
+- **[MUST]** Use `private(set)` for the property you want to write from limited scopes.
 - **[MUST]** Use `weak` for property attributes when possible.
     - You should use `weak` to avoid circular references (eg. `@IBOutlet`, delegate)
 - **[MUST]** Do not use the `unowned` property attribute.
@@ -327,7 +327,7 @@ let url = NSURL.fileURL(withPath: "/foo/bar")
 let url = URL(fileURLWithPath: "/foo/bar")
 ```
 
-- **[MUST]** Do not use functions to handle structs. Use property instead.
+- **[MUST]** Do not use functions to handle structs. Use properties instead.
 
 ```swift
 // Bad

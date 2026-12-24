@@ -24,7 +24,7 @@ To ensure readability and consistency within the code, the guide presents a numb
 ## Imports
 
 - **[MUST]** Remove unused imports.
-- **[MUST]** Don't use wildcard imports except test.
+- **[MUST]** Don't use wildcard imports except in tests.
 
 ## Indentation
 
@@ -55,7 +55,7 @@ String longString = "some long text"
 
 ## Braces
 
-- **[MUST]** Don't start line with braces. They must at the end of their previous line.
+- **[MUST]** Don't start a line with braces. They must be at the end of their previous line.
 
 ```java
 // good
@@ -171,5 +171,5 @@ public class MyClass {
 
 ## Resources
 
-- **[MUST]** Resource file names and resources ids should be snake case.
- - Although Android style forces these prefixes, we don't take it because (1) Oracle standard doesn't have these conventions, and (2) we prefer simpler one if we must chose one of things.
+- **[MUST]** Resource file names and resource ids should be snake case.
+ - Although Android style forces these prefixes, we don't take it because (1) Oracle standard doesn't have these conventions, and (2) we prefer the simpler one if we must choose one.
